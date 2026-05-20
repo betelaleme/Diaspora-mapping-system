@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hero-bg-image {
+  background-image: url('./assets/dark-bg-image.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-primary {
+    background-color: #02182F;
+}
+
+.info-panel {
+  background-image: url('/login-bg.jpg');
+  background-size: contain; /* or cover depending on effect */
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
